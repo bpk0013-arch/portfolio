@@ -1,0 +1,24 @@
+# Python
+*.py
+*.spec
+__pycache__/
+*.pyc
+
+# Build folders
+build/
+dist/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep only portfolio files
+!index.html
+!styles.css
+!script.js
+!README.md
+!profile.jpg
+!resume.pdf
